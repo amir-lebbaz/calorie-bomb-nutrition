@@ -1,5 +1,8 @@
 # Calorie Bomb — Nutrition Supplement Landing Page
 
+![معاينة calorie-bomb-nutrition](./screenshots/preview.png)
+
+
 الصفحة التعريفية لمنتج المكملات الغذائية وزيادة الوزن **Calorie Bomb**، تسلط الضوء على القيم الغذائية (+430 سعرة حرارية و17غ بروتين لكل 100غ) والمكونات الطبيعية للمنتج.
 
 ## المميزات
